@@ -1,0 +1,28 @@
+# Python distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Type checking and linting
+.mypy_cache/
+.pyright/
+.ruff_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Test environments
+.tox/
+.nox/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Debugging
+.prof
+*.stackdump
+
+# Environment-specific files
+.python-version
