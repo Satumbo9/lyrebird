@@ -1,10 +1,10 @@
 import logging 
 from pathlib import Path
-
 #Making logger a utility function:
 
 def get_logger(name:str, level:int) -> logging.Logger:
-    
+
+
     logger = logging.getLogger(name)
     logger.setLevel(logging.DEBUG)
 
@@ -41,10 +41,7 @@ def get_logger(name:str, level:int) -> logging.Logger:
 
 
 #For testing purpose: 
-
 if __name__ == '__main__':
     logger = get_logger('myapp', level=logging.DEBUG)
     logger.warning("Testing my code if works")
-    print(logger.handlers)
-    print(logging.basicConfig)
 
