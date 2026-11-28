@@ -4,7 +4,7 @@ import logging
 from util.logger_util import get_logger
 import io
 
-#Setting up the Logger
+#Setting up the Logger and IO Buffer
 logger = get_logger('lyrebird', level=logging.DEBUG)
 log_buffer = io.StringIO()
 handler = logging.StreamHandler(log_buffer)
