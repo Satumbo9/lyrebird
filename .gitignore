@@ -105,7 +105,6 @@ instance/
 # Sphinx / MkDocs documentation
 docs/_build/
 site/
-test/
 # Celery
 celerybeat-schedule
 celerybeat.pid
