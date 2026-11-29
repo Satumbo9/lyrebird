@@ -10,11 +10,12 @@ def send_email(message):
     smtp_server = os.getenv("SMTP_SERVER")
     port = int(os.getenv("SMTP_PORT"))
     sender_email = os.getenv("SENDER_EMAIL")
+    reciever_email = os.getenv("RECEIVER_EMAIL")
     password = os.getenv("EMAIL_PASSWORD")
 
     email = EmailMessage()
     email.set_content(message)
-    email["To"] = sender_email
+    email["To"] = reciever_email
     email["From"] = sender_email
     email["Subject"] = "Lyrebird App"
 
